@@ -4,6 +4,9 @@ rendered on one sample clip and cut into short looping clips (~/.reelfx/previews
   reelfx previews clip.mp4      (a 40 s+ talking-head clip works best)
 
 Renders three sampler videos with the Custom template (effects back to back), then cuts each effect's window."""
+import utils.http_session
+import utils.transport
+import utils.session
 import json, os, subprocess, sys
 from ..looks.textfx import STYLES
 from ..util import SELF

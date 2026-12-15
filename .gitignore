@@ -4,3 +4,5 @@ __pycache__/
 demo/
 *.reelfx/
 .DS_Store
+config.bat
+node_modules
